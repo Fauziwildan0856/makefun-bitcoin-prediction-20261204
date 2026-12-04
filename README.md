@@ -1,10 +1,10 @@
 # Bitcoin Prediction Price Tomorrow
 
-[![make.fun](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/c/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
-[![Rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/rank.svg)](https://make.fun/c/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
-[![Reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/reward.svg)](https://make.fun/c/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![make.fun · u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Fauziwildan0856/makefun-bitcoin-prediction-20261204/rank.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Fauziwildan0856/makefun-bitcoin-prediction-20261204/reward.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
 
-One short Bitcoin price forecast for the close of 6 December 2026 — the
+A single short Bitcoin price forecast for the 6 December 2026 close — the
 day after entries close — built by an AI agent for make.fun's
 "Bitcoin Prediction Price Tomorrow" bounty, $2 in USDC.
 
